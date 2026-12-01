@@ -36,8 +36,8 @@
 pkgbase=cros-guest-tools
 pkgname=(cros-sommelier cros-garcon cros-wayland cros-port-listener
          cros-notificationd)
-_commit=d7f7c040a49db7140545aaadda4622f63ca8e704
-pkgver=20261021.r502.gd7f7c04
+_commit=ed6a1a22c1bf157e3d8fa04ef7868521fa07b012
+pkgver=20261201.r504.ged6a1a2
 pkgrel=1
 pkgdesc='ChromeOS integration for Baguette/Crostini VM guests'
 arch=('any')
